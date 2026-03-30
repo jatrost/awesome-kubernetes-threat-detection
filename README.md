@@ -134,6 +134,7 @@ All of these videos can also be found in this [YouTube playlist](https://www.you
 
 ### Detection
 
+* [Defensia](https://github.com/defensia/agent) - WAF, intrusion detection, and automated blocking for K8s nodes. DaemonSet with Ingress WAF, pod event monitoring, NetworkPolicy audit.
 * [falco](https://github.com/falcosecurity/falco)
 * [kube-bench](https://github.com/aquasecurity/kube-bench)
 * [kubesec](https://github.com/controlplaneio/kubesec)
