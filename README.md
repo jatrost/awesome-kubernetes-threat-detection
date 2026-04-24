@@ -174,6 +174,7 @@ All of these videos can also be found in this [YouTube playlist](https://www.you
 
 ### Platforms
 
+* [KubeStellar Console](https://console.kubestellar.io) - Open source AI-powered multi-cluster Kubernetes dashboard with compliance dashboards for Falco, OPA/Gatekeeper, and Kyverno. Real-time security observability across hybrid cloud and edge environments. CNCF Sandbox project.
 * [m9sweeper](https://github.com/m9sweeper/m9sweeper) - "m9sweeper is a free and easy kubernetes security platform. It integrates industry-standard open source utilities into a one-stop-shop kubernetes security tool that can walk most kubernetes adminstrators through securing a kubernetes cluster as well as the apps running on the cluster."
 * [anchore](https://anchore.com/) - "Software Composition Analysis from Code to Cloud: Enables security teams to find every piece of software in cloud native applications. Block and fix security issues in minutes rather than days."
 * [Prisma Cloud Compute Edition (formerly Twistlock)](https://github.com/twistlock) - "Prisma Cloud secures applications from code to cloud, enabling security and DevOps teams to effectively collaborate to accelerate secure cloud-native application development and deployment."
