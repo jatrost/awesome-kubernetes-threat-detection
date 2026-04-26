@@ -179,6 +179,7 @@ All of these videos can also be found in this [YouTube playlist](https://www.you
 * [Prisma Cloud Compute Edition (formerly Twistlock)](https://github.com/twistlock) - "Prisma Cloud secures applications from code to cloud, enabling security and DevOps teams to effectively collaborate to accelerate secure cloud-native application development and deployment."
 * [sysdig](https://sysdig.com/) - "Sysdig is a universal system visibility tool with native support for containers"
 * [Aqua Security](https://github.com/aquasecurity) - "Unified Cloud Security: Accelerate secure innovation and protect your entire development lifecycle from code to cloud and back."
+* [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with built-in security observability including supply chain security (SBOM, SLSA), Kyverno policy compliance, RBAC auditing, and AI-powered threat analysis across edge and cloud clusters. CNCF Sandbox project.
 
 ### Misc
 
